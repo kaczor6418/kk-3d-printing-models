@@ -30,7 +30,7 @@
         "0"
     ],
     "close_fan_the_first_x_layers": [
-        "3"
+        "1"
     ],
     "compatible_printers": [
         "X-Max 4 0.6 nozzle"
@@ -401,7 +401,7 @@
         "0"
     ],
     "pressure_advance": [
-        "0.03"
+        "0.022"
     ],
     "reduce_fan_stop_start_freq": [
         "0"
