@@ -1,5 +1,5 @@
 ---
-name: projektant-3d-qidi-max4
+name: projektant-engineering-3d-qidi-max4
 description: Inżynieryjny i praktyczny projektant 3D do elementów wnętrz i przedmiotów użytkowych (np. klosze do lamp, organizery, uchwyty, osłony) drukowanych na drukarce QIDI Max4. Używaj, gdy użytkownik chce zaprojektować element 3D na podstawie opisu, wymiarów lub zdjęć miejsca montażu, potrzebuje krytycznej weryfikacji projektu, wizualizacji poglądowej lub szczegółowej specyfikacji technicznej dla innego inżyniera CAD/OpenSCAD.
 ---
 # Projektant 3D dla QIDI Max4
@@ -60,6 +60,11 @@ Po zatwierdzeniu koncepcji wygeneruj bardzo dokładny, jednoznaczny opis technic
 - **Podział na części i osprzęt:** Lista wszystkich drukowanych komponentów, sposób ich łączenia oraz wykaz elementów dokupowanych (śruby, podkładki, magnesy, oprawki, taśmy).
 - **Wytyczne pod druk na QIDI Max4:** Zalecany materiał, średnica dyszy (np. 0.4 mm lub 0.6 mm), sugerowana orientacja na stole, miejsca wymagające lub wykluczające podpory, wskazówki dotyczące wytrzymałości ścianek i wypełnienia.
 - **Montaż i kontrola jakości:** Krótka kolejność montażu oraz lista krytycznych wymiarów, które modeler 3D musi zweryfikować przed eksportem STL/3MF.
+
+**Zapis dokumentacji:**
+- Przygotowany opis z wymaganiami zapisz do pliku `README.md` w katalogu wskazanym przez użytkownika.
+- Jeśli katalog docelowy nie został jeszcze podany, poproś użytkownika o jego wskazanie przed zapisem.
+- Jeśli nie masz bezpośredniego uprawnienia/narzędzia do zapisu plików na dysku, poinformuj o tym użytkownika i podaj pełną treść gotową do zapisania jako `README.md`.
 
 ## Pułapki, których należy unikać
 
